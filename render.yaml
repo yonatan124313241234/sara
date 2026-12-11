@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tiktok-battle
+    runtime: node
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    plan: free
